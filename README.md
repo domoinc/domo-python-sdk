@@ -110,7 +110,7 @@ domo.groups_list_users(328554991)
 ```
 
 ### Available Functions
-The functions in this package match most parts of the API documented at [developer.domo.com](https://developer.domo.com/) and follow a specific convention. Each set of functions is preceeded by the portion of the API it operates on. The following lists all the sets of functions available in this package. For further help, refer to the help function in Python.
+Use methods on your `Domo` instance to work with the resources in the [Domo API](https://developer.domo.com/). For example, `domo.ds_get(dataset_id)` downloads a data set and `domo.groups_list()` lists groups. Stream methods are on `domo.streams`, such as `domo.streams.get(stream_id)`. For a method's arguments, use Python's built-in help, for example `help(domo.ds_get)`.
 * **Data sets** - This set of functions is designed to transfer data in and out of Domo.
 	* **ds_get** - downloads data from Domo
 	* **ds_create** - creates a new data set
